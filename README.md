@@ -4,7 +4,7 @@ Launcher Minecrafta z wyborem wersji, profilami, Fabric, menedżerem modów (Mod
 
 ## Pobieranie
 
-Strona launchera: **https://broneq227-droid.github.io/kostka-launcher-releases/**
+Strona launchera: **https://kostkalauncher.pl/**
 
 Najnowsza wersja: **[Releases](https://github.com/broneq227-droid/kostka-launcher-releases/releases/latest)**
 
