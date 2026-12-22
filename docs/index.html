@@ -145,6 +145,20 @@ details b { color: var(--text); }
 .small { font-size: 13.5px; color: var(--muted-2); margin-top: 20px !important; }
 .small a { color: var(--muted); }
 
+.discord { display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; padding: 34px 38px; border-radius: 24px; border: 1px solid rgba(88,101,242,.45); background: radial-gradient(520px 220px at 0% 0%, rgba(88,101,242,.28), transparent 70%), linear-gradient(120deg, rgba(25,24,40,.95), rgba(12,11,16,.95)); }
+.discord .dc-ico { width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center; background: #5865f2; color: #fff; box-shadow: 0 14px 40px -10px rgba(88,101,242,.7); }
+.discord .dc-ico svg { width: 42px; height: 42px; }
+.discord h2 { margin: 0 0 6px; font-size: clamp(22px, 2.6vw, 30px); }
+.discord p { margin: 0; color: var(--muted); }
+.discord .online { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; font-size: 13.5px; color: var(--muted-2); }
+.discord .online i { width: 8px; height: 8px; border-radius: 50%; background: #23a55a; box-shadow: 0 0 8px #23a55a; }
+.btn.dc { background: #5865f2; border-color: transparent; color: #fff; box-shadow: 0 10px 30px -8px rgba(88,101,242,.7); }
+.btn.dc:hover { background: #4752c4; }
+.nav .dc-link { display: inline-flex; align-items: center; gap: 7px; }
+.nav .dc-link svg { width: 17px; height: 17px; color: #8b95ff; }
+.foot-links { display: flex; gap: 18px; align-items: center; }
+.foot-links a { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; }
+.foot-links svg { width: 18px; height: 18px; }
 footer { padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 40px; color: var(--muted-2); font-size: 13.5px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 30px; justify-content: space-between; align-items: center; }
 footer a { color: var(--muted); }
@@ -166,6 +180,7 @@ footer a { color: var(--muted); }
   .grid, .steps, .servers { grid-template-columns: 1fr; }
   .server { flex-wrap: wrap; }
   .server .btn { margin-left: 0; }
+  .discord { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 30px 22px; }
   section { padding: 60px 0; }
   .btn.big { width: 100%; justify-content: center; }
 }
@@ -181,6 +196,7 @@ footer a { color: var(--muted); }
       <a href="#visuals">Visuals</a>
       <a href="#serwery">Serwery</a>
       <a href="#faq">FAQ</a>
+      <a class="dc-link" href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Discord</a>
     </nav>
     <a class="btn primary sm dl-setup" href="https://github.com/broneq227-droid/kostka-launcher-releases/releases/latest">Pobierz</a>
   </div>
@@ -320,8 +336,24 @@ footer a { color: var(--muted); }
           <p>Launcher sam wgrywa mody pod wydajność do profili Fabric. Jeśli to za mało, włącz <b>Tryb FPS</b> na stronie Graj w launcherze. Wyłączy on najcięższe efekty Visuals: odbicia na podłodze, zorzę, własne niebo i mgłę.</p></details>
         <details class="reveal"><summary>Instalator czy wersja portable?</summary>
           <p>Polecamy <b>instalator</b>: tworzy skrót i sam się aktualizuje. Wersja <b>portable</b> działa bez instalacji, na przykład z pendrive'a, ale nowe wersje trzeba pobierać ręcznie.</p></details>
+        <details class="reveal"><summary>Mam błąd albo pytanie. Gdzie szukać pomocy?</summary>
+          <p>Wejdź na nasz <a href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener"><b>Discord</b></a> i napisz, co się dzieje. Najlepiej dołącz zrzut ekranu z błędem.</p></details>
         <details class="reveal"><summary>Na jakich wersjach działa Kostka Visuals?</summary>
           <p>Na profilach Fabric z Minecraftem 1.21, 1.21.1, 1.21.4, 1.21.8 i 1.21.11. Domyślny profil launchera jest gotowy do gry od razu.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="discord" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="discord reveal">
+        <div class="dc-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg></div>
+        <div>
+          <h2>Dołącz do naszego Discorda</h2>
+          <p>Pomoc, gdy coś nie działa, ogłoszenia nowych wersji i gracze, z którymi zagrasz na serwerach.</p>
+          <span class="online"><i></i><span class="dc-count">Społeczność Kostka Launcher</span></span>
+        </div>
+        <a class="btn dc big" href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg><span>Dołącz na Discorda<small>kostkalauncher.pl/discord</small></span></a>
       </div>
     </div>
   </section>
@@ -348,6 +380,7 @@ footer a { color: var(--muted); }
 <footer>
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/logo.png" alt="" style="width:28px;height:28px"><span><b style="font-size:14px">KOSTKA</b><small>LAUNCHER</small></span></a>
+    <div class="foot-links"><a href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Discord</a><a href="https://github.com/broneq227-droid/kostka-launcher-releases/releases">Wydania</a></div>
     <span>Kostka Launcher nie jest oficjalnym produktem Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z nimi powiązany.</span>
   </div>
 </footer>
@@ -370,6 +403,14 @@ footer a { color: var(--muted); }
         document.querySelectorAll('.dl-version').forEach((e) => { e.textContent = `Wersja ${v} już dostępna`; });
         document.querySelectorAll('.dl-version-full').forEach((e) => { e.textContent = `Najnowsza wersja: ${v}`; });
       }
+    })
+    .catch(() => {});
+
+  fetch('https://discord.com/api/v10/invites/qxxcsgEVeU?with_counts=true')
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => {
+      const all = d.approximate_member_count, on = d.approximate_presence_count;
+      if (all) document.querySelectorAll('.dc-count').forEach((e) => { e.textContent = on ? `${on} online · ${all} członków` : `${all} członków`; });
     })
     .catch(() => {});
 
