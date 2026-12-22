@@ -152,6 +152,15 @@ details b { color: var(--text); }
 .discord p { margin: 0; color: var(--muted); }
 .discord .online { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; font-size: 13.5px; color: var(--muted-2); }
 .discord .online i { width: 8px; height: 8px; border-radius: 50%; background: #23a55a; box-shadow: 0 0 8px #23a55a; }
+.dc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 18px; }
+.dc-card { padding: 22px; border-radius: var(--radius); border: 1px solid rgba(88,101,242,.28); background: linear-gradient(180deg, rgba(30,30,52,.7), rgba(13,12,18,.9)); }
+.dc-card .ico { background: rgba(88,101,242,.16); border-color: rgba(88,101,242,.45); color: #a5adff; margin-bottom: 14px; }
+.dc-card h3 { margin: 0 0 6px; font-size: 16.5px; }
+.dc-card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.partner-cta { display: flex; align-items: center; gap: 20px; margin-top: 18px; padding: 22px 26px; border-radius: var(--radius); border: 1px dashed rgba(255,212,59,.4); background: rgba(255,212,59,.04); }
+.partner-cta h3 { margin: 0 0 4px; font-size: 17px; }
+.partner-cta p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.partner-cta .btn { margin-left: auto; flex: none; }
 .btn.dc { background: #5865f2; border-color: transparent; color: #fff; box-shadow: 0 10px 30px -8px rgba(88,101,242,.7); }
 .btn.dc:hover { background: #4752c4; }
 .nav .dc-link { display: inline-flex; align-items: center; gap: 7px; }
@@ -171,15 +180,17 @@ footer a { color: var(--muted); }
   .hero .wrap { grid-template-columns: 1fr; gap: 44px; }
   .hero { padding-top: 56px; }
   .hero .shot { transform: none; }
-  .grid, .steps { grid-template-columns: 1fr 1fr; }
+  .grid, .steps, .dc-grid { grid-template-columns: 1fr 1fr; }
   .gallery { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .nav nav { display: none; }
   .nav .btn { margin-left: auto; }
-  .grid, .steps, .servers { grid-template-columns: 1fr; }
+  .grid, .steps, .servers, .dc-grid { grid-template-columns: 1fr; }
   .server { flex-wrap: wrap; }
   .server .btn { margin-left: 0; }
+  .partner-cta { flex-direction: column; align-items: flex-start; }
+  .partner-cta .btn { margin-left: 0; }
   .discord { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 30px 22px; }
   section { padding: 60px 0; }
   .btn.big { width: 100%; justify-content: center; }
@@ -220,6 +231,7 @@ footer a { color: var(--muted); }
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Za darmo</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Windows 10 i 11</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Aktualizuje się sam</span>
+          <span><a href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener" style="color:#a5adff;text-decoration:none;font-weight:600">Discord: pomoc i nowości →</a></span>
         </div>
       </div>
       <div class="shot reveal">
@@ -302,7 +314,7 @@ footer a { color: var(--muted); }
       <div class="head reveal">
         <div class="kicker">Serwery partnerskie</div>
         <h2>Wbijaj na nasze serwery</h2>
-        <p>Serwery partnerskie są od razu na liście w launcherze i w grze. Wchodzisz jednym kliknięciem.</p>
+        <p>Serwery partnerskie są od razu na liście w launcherze i w grze. Wchodzisz jednym kliknięciem. Prowadzisz serwer? <a href="#discord">Zostań partnerem</a>.</p>
       </div>
       <div class="servers">
         <div class="server reveal">
@@ -344,8 +356,13 @@ footer a { color: var(--muted); }
     </div>
   </section>
 
-  <section id="discord" style="padding-bottom:0">
+  <section id="discord">
     <div class="wrap">
+      <div class="head reveal">
+        <div class="kicker">Discord</div>
+        <h2>Oficjalny Discord Kostka Launcher</h2>
+        <p>Tu najpierw pojawia się każda nowa wersja, tu dostaniesz pomoc i tu poznasz ludzi do wspólnej gry.</p>
+      </div>
       <div class="discord reveal">
         <div class="dc-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg></div>
         <div>
@@ -354,6 +371,16 @@ footer a { color: var(--muted); }
           <span class="online"><i></i><span class="dc-count">Społeczność Kostka Launcher</span></span>
         </div>
         <a class="btn dc big" href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18a19.8 19.8 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.7 19.7 0 0 0 6-3c.5-5.1-.8-9.6-3.6-13.6ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg><span>Dołącz na Discorda<small>kostkalauncher.pl/discord</small></span></a>
+      </div>
+      <div class="dc-grid">
+        <div class="dc-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div><h3>Ogłoszenia aktualizacji</h3><p>Każda nowa wersja launchera z listą zmian, zanim jeszcze pobierze się u Ciebie sama.</p></div>
+        <div class="dc-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></div><h3>Pomoc i zgłaszanie błędów</h3><p>Coś nie działa? Wrzuć zrzut ekranu z błędem, a pomożemy. Zgłoszenia od graczy naprawiamy w kolejnych wersjach.</p></div>
+        <div class="dc-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg></div><h3>Pomysły i testy</h3><p>Launcher rozwija się z dnia na dzień. Podsuń pomysł na nowy efekt Visuals albo funkcję i testuj nowości jako pierwszy.</p></div>
+        <div class="dc-card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Społeczność</h3><p>Gracze Kostka Launchera, z którymi wbijesz na serwery partnerskie i pogadasz o grze.</p></div>
+      </div>
+      <div class="partner-cta reveal">
+        <div><h3>Masz serwer Minecraft? Zostań partnerem</h3><p>Serwery partnerskie są na liście w launcherze i w grze, a gracze z Kostka Launcher mogą dostawać u was bonusy, tak jak na FlashCube.pl. Napisz do nas na Discordzie.</p></div>
+        <a class="btn sm dc" href="https://discord.gg/qxxcsgEVeU" target="_blank" rel="noopener">Napisz na Discordzie</a>
       </div>
     </div>
   </section>
