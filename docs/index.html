@@ -142,6 +142,12 @@ details b { color: var(--text); }
 .download h2 { margin-top: 0; }
 .download p { color: var(--muted); margin: 0 auto 28px; max-width: 540px; }
 .download .cta { justify-content: center; }
+.repair { margin-top: 22px; text-align: left; }
+.repair h3 { margin: 0 0 6px; font-size: 22px; }
+.download.repair p { margin-left: 0; margin-right: 0; max-width: none; }
+.repair .cta { justify-content: flex-start; }
+.repair ol { margin: 10px 0 16px; padding-left: 20px; color: var(--muted, #b9b9b9); line-height: 1.7; }
+.repair code { background: rgba(255,255,255,.08); padding: 1px 6px; border-radius: 6px; }
 .small { font-size: 13.5px; color: var(--muted-2); margin-top: 20px !important; }
 .small a { color: var(--muted); }
 
@@ -346,6 +352,8 @@ footer a { color: var(--muted); }
           <p>Dane logowania zostają na Twoim komputerze i są zaszyfrowane. Launcher nie wysyła ich nigdzie poza serwery Microsoftu i Mojang, które są potrzebne do zalogowania.</p></details>
         <details class="reveal"><summary>Gra mi się zacina. Jak dostać więcej FPS?</summary>
           <p>Launcher sam wgrywa mody pod wydajność do profili Fabric. Jeśli to za mało, włącz <b>Tryb FPS</b> na stronie Graj w launcherze. Wyłączy on najcięższe efekty Visuals: odbicia na podłodze, zorzę, własne niebo i mgłę.</p></details>
+        <details class="reveal"><summary>Launcher się nie uruchamia. Co zrobić?</summary>
+          <p>Zainstaluj go ponownie: <a href="#napraw">Zainstaluj ponownie</a>. Konta, profile, mody i światy zostają. Jeśli to nie pomoże, sprawdź Historię ochrony w Zabezpieczeniach Windows albo napisz na <a href="#discord">Discordzie</a>.</p></details>
         <details class="reveal"><summary>Instalator czy wersja portable?</summary>
           <p>Polecamy <b>instalator</b>: tworzy skrót i sam się aktualizuje. Wersja <b>portable</b> działa bez instalacji, na przykład z pendrive'a, ale nowe wersje trzeba pobierać ręcznie.</p></details>
         <details class="reveal"><summary>Mam błąd albo pytanie. Gdzie szukać pomocy?</summary>
@@ -399,6 +407,21 @@ footer a { color: var(--muted); }
           <a class="btn big dl-portable" href="https://github.com/broneq227-droid/kostka-launcher-releases/releases/latest"><span>Wersja portable<small class="dl-psize">bez instalacji</small></span></a>
         </div>
         <p class="small"><span class="dl-version-full">Najnowsza wersja</span> · <a href="https://github.com/broneq227-droid/kostka-launcher-releases/releases">Wszystkie wydania</a></p>
+      </div>
+      <div class="download repair reveal" id="napraw">
+        <h3>Launcher się nie uruchamia? Zainstaluj ponownie</h3>
+        <p>Ponowna instalacja naprawia launcher i <b>niczego nie usuwa</b>: konta, profile, mody, światy i ustawienia zostają, bo leżą osobno w folderze <code>%APPDATA%\.kostka</code>.</p>
+        <ol>
+          <li>Zamknij launcher. Jeśli wisi w tle: <b>Ctrl + Shift + Esc</b> → zakończ „Kostka Launcher”.</li>
+          <li>Pobierz instalator przyciskiem poniżej i uruchom go. Nie musisz niczego odinstalowywać, nowa wersja zastąpi starą.</li>
+          <li>Jeśli launcher znika od razu albo plik jest usuwany, sprawdź <b>Zabezpieczenia Windows → Ochrona przed wirusami → Historia ochrony</b> i zezwól na Kostka Launcher.</li>
+        </ol>
+        <div class="cta">
+          <a class="btn primary big dl-setup" href="https://github.com/broneq227-droid/kostka-launcher-releases/releases/latest">
+            <span>Zainstaluj ponownie<small class="dl-size">Windows · .exe</small></span>
+          </a>
+          <a class="btn big dl-portable" href="https://github.com/broneq227-droid/kostka-launcher-releases/releases/latest"><span>Wersja portable<small>uruchom bez instalacji</small></span></a>
+        </div>
       </div>
     </div>
   </section>
